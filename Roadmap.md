@@ -10,3 +10,7 @@
 ## v1.1.x
 
 1. Support of devices with actuators
+1. Protocol drivers: udp, http. etc
+1. Authorization
+1. Dynamic devices states -- add to descriptiom
+1. Save configuration
