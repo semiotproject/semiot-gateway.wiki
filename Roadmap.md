@@ -1,6 +1,6 @@
 ## [v1.0.0](https://github.com/semiotproject/semiot-gateway/milestones/SemIoT%20Gateway%20v1.0.0)
 
-1. Protocol drivers: udp, http. etc
+1. Protocol driver: udp
 1. Add and configure a device driver
 1. Remove a device driver
 1. Basic API (JSON-LD + Hydra + SemIoT Ontology)
@@ -11,6 +11,7 @@
 
 ## v1.1.x
 
+1. More protocol drivers: http. etc
 1. Support of devices with actuators
 1. Authorization
 1. Dynamic devices states -- add to descriptiom
