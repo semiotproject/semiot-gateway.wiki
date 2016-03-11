@@ -8,10 +8,12 @@
     1. Description of a device
     1. Device resource observation
     1. Subscribe for observations via Websocket
+1. Protocol drivers interface
 
 ## v1.1.x
 
-1. More protocol drivers: http. etc
+1. Device drivers interface
+1. More device drivers (http. etc)
 1. Support of devices with actuators
 1. Authorization
 1. Dynamic devices states -- add to descriptiom
